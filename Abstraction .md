@@ -68,3 +68,4 @@ c.calculate_area()
 <img width="587" height="185" alt="image" src="https://github.com/user-attachments/assets/a38faf22-8648-4bce-b3c9-b3f2135c5e3c" />
 
 ## Result
+Thus, the abstract class Shape with the abstract method calculate_area() was successfully implemented, and the subclasses Rectangle and Circle correctly calculated and displayed their respective areas.
